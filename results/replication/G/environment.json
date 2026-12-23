@@ -1,0 +1,42 @@
+{
+  "python": "3.12.13",
+  "device": "mps",
+  "torch": "2.16.0",
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "processor": "arm",
+  "gpu": "Apple M5",
+  "cpu_threads": 1,
+  "mps_fallback": "0",
+  "weight_sha256": "07b6b8fa3e2e89c2a6c8e2288341d204cdb15e62497533f9b2aaa5b5525db705",
+  "config": {
+    "vocab_size": 4096,
+    "d_model": 256,
+    "n_heads": 8,
+    "n_layers": 4,
+    "ffn_dim": 768,
+    "max_seq_len": 2048,
+    "rope_base": 10000.0,
+    "eps": 1e-05
+  },
+  "precision": "float32",
+  "warmups": 3,
+  "repeats": 15,
+  "seeds": {
+    "model": 42,
+    "inputs": 43,
+    "order": 45
+  },
+  "cases": [
+    {
+      "prompt": 512,
+      "tokens": "f0f95f96075097866ff78ebccfb81a533075d710ae4c3cb47757ca3ef169043c",
+      "kv": "ec5560965dee5679e1fbb7455b8b1cce359085e2a8946eb63034d1bc9f9f92bb"
+    },
+    {
+      "prompt": 1024,
+      "tokens": "ea0e8af1fb760549d46499938a42be1c5e9508e22adddd95eff1571c4c651c69",
+      "kv": "9b436c61c6d96ed6f6a06327fc22000d0da111f16ec49f0e98529eed744223fb"
+    }
+  ]
+}

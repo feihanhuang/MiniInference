@@ -1,0 +1,177 @@
+{
+  "python": "3.12.13",
+  "device": "mps",
+  "torch": "2.16.0",
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "processor": "arm",
+  "gpu": "Apple M5",
+  "cpu_threads": 1,
+  "mps_fallback": "0",
+  "config": {
+    "vocab_size": 4096,
+    "d_model": 512,
+    "n_heads": 8,
+    "n_layers": 6,
+    "ffn_dim": 1536,
+    "max_seq_len": 2048,
+    "rope_base": 10000.0,
+    "eps": 1e-05
+  },
+  "parameters": 24648192,
+  "weight_sha256": "00eb4b27ed5b9e82ca468ef50d8c80347c570dfab374c873b02dddff15eb409b",
+  "precision": "float32",
+  "chip": "Apple M5",
+  "seeds": {
+    "model": 42,
+    "inputs": 43,
+    "order": 44
+  },
+  "warmups": 3,
+  "repeats": 10,
+  "grid": [
+    [
+      1024,
+      1,
+      32
+    ],
+    [
+      32,
+      1,
+      32
+    ],
+    [
+      256,
+      1,
+      32
+    ]
+  ],
+  "cases": [
+    {
+      "prompt": 1024,
+      "batch": 1,
+      "steps": 32,
+      "input_sha256": "f0c1aa723afb496cb0fa95770e10b19533557b17bee952740c08b96233f0a892",
+      "errors": {
+        "none": [
+          1.8477439880371094e-06,
+          2.1457672119140625e-06
+        ],
+        "dynamic": [
+          2.1457672119140625e-06,
+          2.1457672119140625e-06
+        ],
+        "static": [
+          2.1457672119140625e-06,
+          2.1457672119140625e-06
+        ],
+        "growing": [
+          2.1457672119140625e-06,
+          2.1457672119140625e-06
+        ]
+      },
+      "post_decode": {
+        "none": {
+          "live_bytes": 100698368,
+          "driver_bytes": 1234894848
+        },
+        "dynamic": {
+          "live_bytes": 128616704,
+          "driver_bytes": 1234894848
+        },
+        "static": {
+          "live_bytes": 152209664,
+          "driver_bytes": 1234894848
+        },
+        "growing": {
+          "live_bytes": 152209664,
+          "driver_bytes": 1234894848
+        }
+      }
+    },
+    {
+      "prompt": 32,
+      "batch": 1,
+      "steps": 32,
+      "input_sha256": "2511e22168295472735f2691446df73dc4c215fefb24e564d7a4e77b26030764",
+      "errors": {
+        "none": [
+          2.1457672119140625e-06,
+          2.1457672119140625e-06
+        ],
+        "dynamic": [
+          2.1457672119140625e-06,
+          2.1457672119140625e-06
+        ],
+        "static": [
+          2.1457672119140625e-06,
+          2.1457672119140625e-06
+        ],
+        "growing": [
+          2.1457672119140625e-06,
+          2.1457672119140625e-06
+        ]
+      },
+      "post_decode": {
+        "none": {
+          "live_bytes": 100690432,
+          "driver_bytes": 1234894848
+        },
+        "dynamic": {
+          "live_bytes": 102263296,
+          "driver_bytes": 1234894848
+        },
+        "static": {
+          "live_bytes": 152201728,
+          "driver_bytes": 1234894848
+        },
+        "growing": {
+          "live_bytes": 102263296,
+          "driver_bytes": 1234894848
+        }
+      }
+    },
+    {
+      "prompt": 256,
+      "batch": 1,
+      "steps": 32,
+      "input_sha256": "dce8a11b725acd09c3f83f993d67b53a267bd7b846db66948435445e948fbaa0",
+      "errors": {
+        "none": [
+          2.0265579223632812e-06,
+          2.0265579223632812e-06
+        ],
+        "dynamic": [
+          2.0265579223632812e-06,
+          2.0265579223632812e-06
+        ],
+        "static": [
+          2.0265579223632812e-06,
+          2.0265579223632812e-06
+        ],
+        "growing": [
+          2.0265579223632812e-06,
+          2.0265579223632812e-06
+        ]
+      },
+      "post_decode": {
+        "none": {
+          "live_bytes": 100692224,
+          "driver_bytes": 1251672064
+        },
+        "dynamic": {
+          "live_bytes": 107770112,
+          "driver_bytes": 1251672064
+        },
+        "static": {
+          "live_bytes": 151220480,
+          "driver_bytes": 1251672064
+        },
+        "growing": {
+          "live_bytes": 113275136,
+          "driver_bytes": 1251672064
+        }
+      }
+    }
+  ]
+}

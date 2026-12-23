@@ -1,0 +1,181 @@
+{
+  "python": "3.12.13",
+  "device": "mps",
+  "torch": "2.16.0",
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "processor": "arm",
+  "gpu": "Apple M5",
+  "cpu_threads": 1,
+  "mps_fallback": "0",
+  "config": null,
+  "parameters": 0,
+  "weight_sha256": null,
+  "precision": "float32",
+  "chip": "Apple M5",
+  "seeds": {
+    "model": 42,
+    "inputs": 43,
+    "order": 44
+  },
+  "warmups": 3,
+  "repeats": 10,
+  "grid": [
+    [
+      127,
+      1,
+      34
+    ],
+    [
+      255,
+      1,
+      34
+    ],
+    [
+      512,
+      1,
+      34
+    ],
+    [
+      128,
+      1,
+      34
+    ],
+    [
+      511,
+      1,
+      34
+    ],
+    [
+      31,
+      1,
+      34
+    ],
+    [
+      257,
+      1,
+      34
+    ],
+    [
+      64,
+      1,
+      34
+    ],
+    [
+      1024,
+      1,
+      34
+    ],
+    [
+      33,
+      1,
+      34
+    ],
+    [
+      32,
+      1,
+      34
+    ],
+    [
+      513,
+      1,
+      34
+    ],
+    [
+      256,
+      1,
+      34
+    ],
+    [
+      129,
+      1,
+      34
+    ]
+  ],
+  "cases": [
+    {
+      "prompt": 127,
+      "batch": 1,
+      "steps": 34,
+      "input_sha256": "ce08258fe642bd0bd777b2a29984d4ce20cbf7c0fcc9d78ea62dc8b631b9a63c"
+    },
+    {
+      "prompt": 255,
+      "batch": 1,
+      "steps": 34,
+      "input_sha256": "7bba1d10a0e8e98be13ab4aee3fa525df4cd7791a45efe3e68ab9cc7077f2fb5"
+    },
+    {
+      "prompt": 512,
+      "batch": 1,
+      "steps": 34,
+      "input_sha256": "c0a087ff3032babed5cab5acc0f90d4fbd286ed1eba03ba663bf6380e97ca8b7"
+    },
+    {
+      "prompt": 128,
+      "batch": 1,
+      "steps": 34,
+      "input_sha256": "6744641b20650bca60fac66643b17b0d60ea745e9c7eade3b5dca6b157a47db2"
+    },
+    {
+      "prompt": 511,
+      "batch": 1,
+      "steps": 34,
+      "input_sha256": "7446a140f8a442e62069f59aff1f0ea0dafa32d1fcbdc9d17999ec0c04721f62"
+    },
+    {
+      "prompt": 31,
+      "batch": 1,
+      "steps": 34,
+      "input_sha256": "d7b7205de19ed367a1c983428438a8f47057828306d8f04c47f40f14f3d5e1ae"
+    },
+    {
+      "prompt": 257,
+      "batch": 1,
+      "steps": 34,
+      "input_sha256": "23127d6860a1449a4c5a9432ac576fcee8db207f1e219ef46595d7893c5c4463"
+    },
+    {
+      "prompt": 64,
+      "batch": 1,
+      "steps": 34,
+      "input_sha256": "0c83e7e1e7ce58817ff8810b208d1b53fa3c2905d7ae5a62deb513154558af4b"
+    },
+    {
+      "prompt": 1024,
+      "batch": 1,
+      "steps": 34,
+      "input_sha256": "11c0f6ffc8bc9755d0f3870dedba73090880d7a0179319577a61e64e0b558bfc"
+    },
+    {
+      "prompt": 33,
+      "batch": 1,
+      "steps": 34,
+      "input_sha256": "3fd7b0b68c017723495d313af647777d2cbd15f6a401c49d4f9eec4564fec231"
+    },
+    {
+      "prompt": 32,
+      "batch": 1,
+      "steps": 34,
+      "input_sha256": "1e721407b6c2be861727322013d9a0ed8ef2cd5a94430a27e9221aa1dff75c43"
+    },
+    {
+      "prompt": 513,
+      "batch": 1,
+      "steps": 34,
+      "input_sha256": "dbad1b48e3939319a4af9ce35bb1825583b66eb1fb804839188ea2c8793c1df6"
+    },
+    {
+      "prompt": 256,
+      "batch": 1,
+      "steps": 34,
+      "input_sha256": "0d137b9469a3d011ba46bdd982b575fe2d808a4ad6cbe38553e336e86a556744"
+    },
+    {
+      "prompt": 129,
+      "batch": 1,
+      "steps": 34,
+      "input_sha256": "49c5ce5b8826ddb7bbf5fda39d1ef2abe5662348a34bb37eb5d3f399197e5d60"
+    }
+  ]
+}
