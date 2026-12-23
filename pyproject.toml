@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mini-inference-lab"
+version = "1.0.0"
+description = "A small PyTorch transformer and KV-cache allocation study"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.4", "matplotlib>=3.7", "numpy>=1.26"]
+
+[tool.setuptools.packages.find]
+include = ["minillm*"]
