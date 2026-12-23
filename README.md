@@ -135,4 +135,4 @@ Repeat on separate days with multiple streams. Sweep the static limit and growth
 
 ## Development note
 
-AI coding tools were used extensively for implementation, experimentation, and documentation.
+AI coding tools were used for implementation, experimentation, and documentation.
